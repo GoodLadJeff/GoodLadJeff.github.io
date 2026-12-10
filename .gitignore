@@ -1,0 +1,8 @@
+﻿node_modules/
+.DS_Store
+Thumbs.db
+
+# Old school reels (hidden in data/site.json, kept locally only)
+media/reels/reel-2023.mp4
+media/reels/reel-2024.mp4
+media/reels/reel-2025.mp4

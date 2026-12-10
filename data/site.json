@@ -1,0 +1,569 @@
+{
+  "meta": {
+    "title": {
+      "fr": "Geoffroy Bordenave · Programmeur Gameplay",
+      "en": "Geoffroy Bordenave · Gameplay Programmer"
+    },
+    "description": {
+      "fr": "Portfolio de Geoffroy Bordenave, programmeur gameplay (Unreal Engine 5, C++, C#).",
+      "en": "Portfolio of Geoffroy Bordenave, gameplay programmer (Unreal Engine 5, C++, C#)."
+    }
+  },
+  "identity": {
+    "first": "Geoffroy",
+    "last": "Bordenave",
+    "title": {
+      "fr": "Programmeur Gameplay",
+      "en": "Gameplay Programmer"
+    },
+    "stack": "Unreal Engine 5 · C++ · Blueprints · Unity · C#",
+    "status": {
+      "fr": "Ouvert aux opportunités",
+      "en": "Open to opportunities"
+    },
+    "location": "Paris, France",
+    "pitch": {
+      "fr": "Je développe ce que le joueur a entre les mains : capacités des personnages, coop en ligne, menus, et les outils qui permettent aux game designers de tout régler. J'ai été lead programmeur sur **That One Otter Game**, sorti sur Steam, et j'ai récemment passé 6 mois chez **Odd Ones** sur un jeu en coop sous Unreal Engine 5.",
+      "en": "I build what players get their hands on: character abilities, online co-op, menus, and the tools designers use to tune them. I was lead programmer on **That One Otter Game**, released on Steam, and most recently spent 6 months at **Odd Ones** on an Unreal Engine 5 co-op game."
+    }
+  },
+  "links": {
+    "email": "bordenave.geoffroy@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/geoffroybordenave/",
+    "github": "https://github.com/GoodLadJeff"
+  },
+  "cv": [
+    {
+      "lang": "en",
+      "label": {
+        "fr": "CV (anglais)",
+        "en": "Resume (English)"
+      },
+      "file": "cv/CV_Geoffroy_Bordenave_EN.pdf"
+    },
+    {
+      "lang": "fr",
+      "label": {
+        "fr": "CV (français)",
+        "en": "Resume (French)"
+      },
+      "file": "cv/CV_Geoffroy_Bordenave_FR.pdf",
+      "hidden": true
+    }
+  ],
+  "reels": [
+    {
+      "id": "reel-2026",
+      "title": "Demoreel 2026",
+      "video": "media/reels/reel-2026.mp4",
+      "poster": "media/posters/reel-2026.jpg"
+    },
+    {
+      "id": "reel-2025",
+      "title": "Demoreel 2025",
+      "video": "media/reels/reel-2025.mp4",
+      "poster": "media/posters/reel-2025.jpg",
+      "hidden": true
+    },
+    {
+      "id": "reel-2024",
+      "title": "Demoreel 2024",
+      "video": "media/reels/reel-2024.mp4",
+      "poster": "media/posters/reel-2024.jpg",
+      "hidden": true
+    },
+    {
+      "id": "reel-2023",
+      "title": "Demoreel 2023",
+      "video": "media/reels/reel-2023.mp4",
+      "poster": "media/posters/reel-2023.jpg",
+      "hidden": true
+    }
+  ],
+  "featured": [
+    {
+      "id": "oddones",
+      "title": {
+        "fr": "Jeu non annoncé",
+        "en": "Unannounced game"
+      },
+      "org": "Odd Ones",
+      "role": {
+        "fr": "Programmeur Gameplay",
+        "en": "Gameplay Programmer"
+      },
+      "start": "2026-06",
+      "end": "2026-11",
+      "facts": [
+        {
+          "fr": "6 mois",
+          "en": "6 months"
+        },
+        "Unreal Engine 5",
+        "C++, Blueprints"
+      ],
+      "summary": {
+        "fr": "Jeu coopératif asymétrique à 2 joueurs, en ligne et en écran partagé.",
+        "en": "Asymmetric 2-player co-op game, online and split screen."
+      },
+      "bullets": [
+        {
+          "fr": "Capacités des deux personnages en C++ avec le Gameplay Ability System : une lampe torche qui révèle, dissipe et ralentit les ennemis, et une onde de choc chargée dont la taille et le temps de recharge évoluent",
+          "en": "Programmed both characters' core abilities in C++ with the Gameplay Ability System: a flashlight that reveals, dispels and slows enemies, and a charged shockwave with scaling size and cooldown"
+        },
+        {
+          "fr": "Système d'interaction et portes coopératives qui demandent les deux joueurs, répliqués en local et en ligne",
+          "en": "Built the interaction system and co-op doors that need both players, replicated for local and online play"
+        },
+        {
+          "fr": "Contrôles des personnages répliqués (rotation twin-stick, course) et effets d'état pilotés par des courbes (asthme, ralentissements, étourdissements)",
+          "en": "Wrote replicated character controls (twin-stick rotation, run) and status effects driven by curves (asthma, slows, stuns)"
+        },
+        {
+          "fr": "Menus pause et inventaire par joueur, en écran partagé et en ligne (synchro serveur/client), avec sauvegarde des objets collectés et navigation à la manette",
+          "en": "Made the pause and inventory menus work per player in split screen and online (server/client sync), with saved collectables and gamepad navigation"
+        },
+        {
+          "fr": "Pour les designers : événements Blueprint, data assets et un niveau de démo par fonctionnalité",
+          "en": "Gave designers Blueprint hooks, data assets and a demo level for each feature"
+        },
+        {
+          "fr": "À partir de fin octobre, nouvelles fonctionnalités développées avec des agents IA (Claude Code) : IA ennemie, écran partagé dynamique, indications de touches, outils d'éditeur ; je spécifiais chaque fonctionnalité, puis la testais et l'ajustais dans le moteur",
+          "en": "From late October, built new features with AI coding agents (Claude Code): enemy AI, dynamic split screen, input prompts, editor tools; I specified each feature, then tested and iterated on it in the engine"
+        }
+      ],
+      "media": {
+        "type": "placeholder",
+        "text": {
+          "fr": "Jeu non annoncé : pas encore d'images publiques",
+          "en": "Unannounced game: no public footage yet"
+        }
+      },
+      "links": []
+    },
+    {
+      "id": "otter",
+      "title": "That One Otter Game",
+      "org": "ARTFX",
+      "role": "Lead Game Programmer",
+      "start": "2024",
+      "end": "2025",
+      "facts": [
+        {
+          "fr": "1,5 an",
+          "en": "1.5 years"
+        },
+        "Unreal Engine",
+        "C++, Blueprints",
+        {
+          "fr": "7 personnes + ~10 contributeurs",
+          "en": "Core team of 7 + ~10 contributors"
+        }
+      ],
+      "summary": {
+        "fr": "Jeu coopératif systémique en local, projet de fin d'études à ARTFX, sorti gratuitement sur Steam en juillet 2025.",
+        "en": "Systemic couch co-op game, my ARTFX final-year project, released free on Steam in July 2025."
+      },
+      "bullets": [
+        {
+          "fr": "Plus de 1 400 évaluations sur Steam, 87 % positives ; dans le top 10 « Nouveautés populaires » de Steam à sa sortie",
+          "en": "1,400+ reviews on Steam, 87% positive; reached the top 10 of Steam's New & Trending at launch"
+        },
+        {
+          "fr": "Coordination technique d'une équipe de 7, plus une dizaine de contributeurs",
+          "en": "Led technical coordination for a core team of 7, plus about 10 additional contributors"
+        },
+        {
+          "fr": "Playtests réguliers avec d'autres étudiants, et itérations à partir des retours",
+          "en": "Ran regular peer playtests and iterated on the game from the feedback"
+        }
+      ],
+      "media": {
+        "type": "video",
+        "src": "media/clips/otter.mp4",
+        "poster": "media/posters/otter.jpg"
+      },
+      "links": [
+        {
+          "label": {
+            "fr": "Voir sur Steam",
+            "en": "View on Steam"
+          },
+          "url": "https://store.steampowered.com/app/3823460/That_One_Otter_Game/"
+        }
+      ]
+    },
+    {
+      "id": "fishstick",
+      "title": "Fish Stick Protocol",
+      "org": "Maracas Studio",
+      "role": {
+        "fr": "Stagiaire programmeur gameplay",
+        "en": "Gameplay Programmer Intern"
+      },
+      "start": "2025",
+      "facts": [
+        {
+          "fr": "Stage de 4 mois",
+          "en": "4-month internship"
+        },
+        "Unity",
+        "C#",
+        {
+          "fr": "Équipe de 7",
+          "en": "Team of 7"
+        }
+      ],
+      "summary": {
+        "fr": "Jeu coopératif en ligne développé par Maracas Studio.",
+        "en": "Online co-op game developed by Maracas Studio."
+      },
+      "bullets": [
+        {
+          "fr": "Interface de la boutique en jeu, reliée à Steamworks et à une base de données SQL",
+          "en": "Built the in-game shop UI, connected to Steamworks and an SQL database"
+        },
+        {
+          "fr": "Succès Steam avec l'API Steamworks",
+          "en": "Implemented Steam achievements with the Steamworks API"
+        },
+        {
+          "fr": "Récapitulatif de fin de mission : objets ramassés, morts, moment de la mort et réanimations de chaque joueur",
+          "en": "Built the end-of-mission recap, tracking each player's items picked up, deaths, time of death and revives"
+        },
+        {
+          "fr": "Reproduction, analyse et correction de bugs ; rapports de bugs et plans de tests",
+          "en": "Reproduced, analyzed and fixed bugs; wrote bug reports and test plans"
+        }
+      ],
+      "media": {
+        "type": "video",
+        "src": "media/clips/fishstick.mp4",
+        "poster": "media/posters/fishstick.jpg"
+      },
+      "links": []
+    }
+  ],
+  "projects": [
+    {
+      "id": "rollingball",
+      "title": "Rolling Ball",
+      "role": {
+        "fr": "Programmeur moteur",
+        "en": "Engine Programmer"
+      },
+      "facts": [
+        {
+          "fr": "Solo",
+          "en": "Solo"
+        },
+        {
+          "fr": "3 semaines",
+          "en": "3 weeks"
+        },
+        "C++, raylib, Bullet Physics"
+      ],
+      "summary": {
+        "fr": "Petit moteur 3D maison en C++ : rendu avec raylib, collisions et physique de la balle avec Bullet.",
+        "en": "Small custom 3D framework in C++: raylib for rendering, Bullet Physics for collisions and ball physics."
+      },
+      "video": "media/clips/rollingball.mp4",
+      "poster": "media/posters/rollingball.jpg"
+    },
+    {
+      "id": "bubblepopper",
+      "title": "Bubble Popper",
+      "role": {
+        "fr": "Programmeur gameplay",
+        "en": "Gameplay Programmer"
+      },
+      "jam": true,
+      "facts": [
+        {
+          "fr": "Équipe de 5",
+          "en": "Team of 5"
+        },
+        {
+          "fr": "2 jours",
+          "en": "2 days"
+        },
+        "Unreal Engine, Blueprints"
+      ],
+      "video": "media/clips/bubblepopper.mp4",
+      "poster": "media/posters/bubblepopper.jpg"
+    },
+    {
+      "id": "eterlou",
+      "title": "Eterlou",
+      "role": {
+        "fr": "Programmeur gameplay, level designer",
+        "en": "Gameplay Programmer, Level Designer"
+      },
+      "facts": [
+        {
+          "fr": "Équipe de 6",
+          "en": "Team of 6"
+        },
+        {
+          "fr": "3 mois",
+          "en": "3 months"
+        },
+        "Unity, C#"
+      ],
+      "video": "media/clips/eterlou.mp4",
+      "poster": "media/posters/eterlou.jpg"
+    },
+    {
+      "id": "splitcube",
+      "title": "Split Cube",
+      "role": {
+        "fr": "Programmeur gameplay, level designer",
+        "en": "Gameplay Programmer, Level Designer"
+      },
+      "facts": [
+        {
+          "fr": "Équipe de 5",
+          "en": "Team of 5"
+        },
+        {
+          "fr": "3 mois",
+          "en": "3 months"
+        },
+        "Unity, C#"
+      ],
+      "video": "media/clips/splitcube.mp4",
+      "poster": "media/posters/splitcube.jpg",
+      "portrait": true
+    },
+    {
+      "id": "rooting",
+      "title": "I Am Rooting For You",
+      "role": {
+        "fr": "Programmeur gameplay",
+        "en": "Gameplay Programmer"
+      },
+      "jam": true,
+      "facts": [
+        {
+          "fr": "Équipe de 9",
+          "en": "Team of 9"
+        },
+        {
+          "fr": "2 jours",
+          "en": "2 days"
+        },
+        "Unity, C#"
+      ],
+      "video": "media/clips/rooting.mp4",
+      "poster": "media/posters/rooting.jpg"
+    },
+    {
+      "id": "keepthinking",
+      "title": "Keep Thinking",
+      "role": {
+        "fr": "Programmeur gameplay, level designer",
+        "en": "Gameplay Programmer, Level Designer"
+      },
+      "facts": [
+        {
+          "fr": "Solo",
+          "en": "Solo"
+        },
+        {
+          "fr": "3 mois",
+          "en": "3 months"
+        },
+        "Unity, C#"
+      ],
+      "video": "media/clips/keepthinking.mp4",
+      "poster": "media/posters/keepthinking.jpg"
+    },
+    {
+      "id": "windmaster",
+      "title": "Wind Master",
+      "role": {
+        "fr": "Programmeur gameplay, level designer",
+        "en": "Gameplay Programmer, Level Designer"
+      },
+      "facts": [
+        {
+          "fr": "Équipe de 2",
+          "en": "Team of 2"
+        },
+        {
+          "fr": "2 mois",
+          "en": "2 months"
+        },
+        "Unity, C#"
+      ],
+      "video": "media/clips/windmaster.mp4",
+      "poster": "media/posters/windmaster.jpg"
+    },
+    {
+      "id": "josh",
+      "title": "Josh the Ghost",
+      "role": {
+        "fr": "Programmeur gameplay",
+        "en": "Gameplay Programmer"
+      },
+      "facts": [
+        {
+          "fr": "Solo",
+          "en": "Solo"
+        },
+        {
+          "fr": "2 mois",
+          "en": "2 months"
+        },
+        "Unity, C#"
+      ],
+      "video": "media/clips/josh.mp4",
+      "poster": "media/posters/josh.jpg"
+    },
+    {
+      "id": "hive",
+      "title": "Hive",
+      "role": {
+        "fr": "Programmeur gameplay",
+        "en": "Gameplay Programmer"
+      },
+      "facts": [
+        {
+          "fr": "Solo",
+          "en": "Solo"
+        },
+        {
+          "fr": "2 mois",
+          "en": "2 months"
+        },
+        "Adobe Animate, ActionScript 3"
+      ],
+      "video": "media/clips/hive.mp4",
+      "poster": "media/posters/hive.jpg"
+    }
+  ],
+  "tools": {
+    "hidden": true,
+    "items": [
+      {
+        "id": "glint",
+        "title": "Glint",
+        "facts": [
+          "Rust",
+          "TypeScript",
+          "Tauri, Svelte"
+        ],
+        "summary": {
+          "fr": "IDE pour Unreal, Unity et Godot, piloté par Claude Code via MCP : navigation C++ rapide, builds, lancement multijoueur. Co-conçu avec un autre programmeur (fonctionnalités et tests).",
+          "en": "IDE for Unreal, Unity and Godot that Claude Code drives through MCP: fast C++ navigation, builds, multiplayer launch. Co-designed with a fellow programmer (features and testing)."
+        }
+      },
+      {
+        "id": "cvbuilder",
+        "title": "CV Builder",
+        "facts": [
+          "Node.js",
+          "JavaScript"
+        ],
+        "summary": {
+          "fr": "Éditeur de CV bilingue : aperçu en direct, versions par candidature, export PDF. Claude Code peut aussi le piloter en ligne de commande.",
+          "en": "Bilingual resume editor: live preview, per-application versions, PDF export. Claude Code can also drive it from the command line."
+        }
+      },
+      {
+        "id": "audiotrimmer",
+        "title": "Audio Trimmer",
+        "facts": [
+          "Python",
+          "ffmpeg"
+        ],
+        "summary": {
+          "fr": "Outil de bureau pour découper des fichiers audio : forme d'onde, écoute de la sélection, export en 9 formats.",
+          "en": "Desktop tool to trim audio files: waveform view, selection preview, export to 9 formats."
+        }
+      }
+    ]
+  },
+  "ui": {
+    "nav_work": {
+      "fr": "Projets",
+      "en": "Work"
+    },
+    "nav_reels": {
+      "fr": "Démos",
+      "en": "Reels"
+    },
+    "nav_contact": {
+      "fr": "Contact",
+      "en": "Contact"
+    },
+    "contact_me": {
+      "fr": "Me contacter",
+      "en": "Get in touch"
+    },
+    "featured": {
+      "fr": "Projets principaux",
+      "en": "Featured work"
+    },
+    "what_i_did": {
+      "fr": "Ce que j'ai fait",
+      "en": "What I did"
+    },
+    "more_projects": {
+      "fr": "Autres projets",
+      "en": "More projects"
+    },
+    "more_projects_sub": {
+      "fr": "Projets d'école, game jams et projets perso.",
+      "en": "School projects, game jams and personal projects."
+    },
+    "game_jam": {
+      "fr": "Game jam",
+      "en": "Game jam"
+    },
+    "reels": {
+      "fr": "Démos vidéo",
+      "en": "Demoreels"
+    },
+    "earlier_reels": {
+      "fr": "Démos précédentes",
+      "en": "Earlier reels"
+    },
+    "tools": {
+      "fr": "Outils développés avec des agents IA",
+      "en": "Tools built with AI agents"
+    },
+    "tools_sub": {
+      "fr": "Logiciels que j'ai conçus et fait développer par des agents de code IA (Claude Code) : j'ai défini les fonctionnalités, testé et itéré.",
+      "en": "Software I designed and had AI coding agents (Claude Code) write: I defined the features, tested and iterated."
+    },
+    "contact_title": {
+      "fr": "Travaillons ensemble",
+      "en": "Let's work together"
+    },
+    "contact_text": {
+      "fr": "Je cherche un poste de programmeur gameplay en France. Le plus simple est de m'écrire.",
+      "en": "I'm looking for a gameplay programming role in France. The easiest way to reach me is by email."
+    },
+    "copy": {
+      "fr": "Copier",
+      "en": "Copy"
+    },
+    "copied": {
+      "fr": "Copié",
+      "en": "Copied"
+    },
+    "present": {
+      "fr": "aujourd'hui",
+      "en": "present"
+    },
+    "play": {
+      "fr": "Lire",
+      "en": "Play"
+    },
+    "lang_switch": {
+      "fr": "English",
+      "en": "Français"
+    }
+  }
+}
