@@ -81,6 +81,7 @@ function topbar() {
 function cvButtons(cls = 'btn') {
   return D.cv
     .filter(visible)
+    .sort((a, b) => (b.lang === lang) - (a.lang === lang)) // visitor's language first
     .map((c) => `<a class="${cls}" href="${esc(c.file)}" download>${icon('download')}${esc(tr(c.label))}</a>`)
     .join('');
 }
